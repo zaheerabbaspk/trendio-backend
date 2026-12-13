@@ -4,3 +4,7 @@ dist/
 *.json.key
 uploads/
 videos.json
+*firebase-adminsdk*.json
+*service-account*.json
+likeloo-44872-firebase-adminsdk-fbsvc-abcd95e817.json
+trendio-cd3b3-firebase-adminsdk-fbsvc-172f29851f.json
