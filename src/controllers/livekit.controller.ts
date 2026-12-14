@@ -2,7 +2,13 @@ import { Request, RequestHandler } from 'express';
 import { randomUUID } from 'crypto';
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 import { AccessToken, RoomServiceClient, WebhookReceiver } from 'livekit-server-sdk';
+import WebSocket from 'ws';
 import { FirebaseRequest } from './livekit-auth';
+
+// Polyfill WebSocket for Node.js < 22 (required by livekit-server-sdk)
+if (typeof globalThis.WebSocket === 'undefined') {
+  (globalThis as any).WebSocket = WebSocket;
+}
 
 let supabase: SupabaseClient | undefined;
 let roomService: RoomServiceClient | undefined;

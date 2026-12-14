@@ -1,8 +1,11 @@
 {
   "name": "backend",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "",
   "main": "src/index.ts",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "nodemon --exec ts-node src/index.ts",
     "build": "echo 'build skipped'",
@@ -19,19 +22,20 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/multer": "^1.4.11",
-    "@types/node": "^25.0.10",
+    "@types/node": "^22.0.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^17.2.3",
     "express": "^4.21.2",
     "firebase-admin": "^13.6.0",
     "jsonwebtoken": "^9.0.3",
-    "livekit-server-sdk": "^2.20.2",
+    "livekit-server-sdk": "^2.8.0",
     "multer": "^1.4.5-lts.1",
     "pg": "^8.17.2",
     "socket.io": "^4.8.3",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "ws": "^8.18.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.11"
